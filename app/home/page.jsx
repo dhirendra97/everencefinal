@@ -693,9 +693,9 @@ export default function HomePage() {
       />
       
       {/* Home Page with Layout */}
-      <Layout>
+      {/* <Layout> */}
         <Home />
-      </Layout>
+      {/* </Layout> */}
     </>
   );
 }

@@ -138,10 +138,10 @@ const Footer = () => {
       <div
         aria-hidden="true"
         className="pointer-events-none absolute inset-0 opacity-5"
-        style={{
-          backgroundImage: "url('/icons/ftring.png')",
-          backgroundRepeat: "repeat",
-        }}
+        // style={{
+        //   backgroundImage: "url('/icons/fng.svg')",
+        //   backgroundRepeat: "repeat",
+        // }}
       />
 
       {/* =====================================================

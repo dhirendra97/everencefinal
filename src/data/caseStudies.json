@@ -5,7 +5,6 @@
     "industry": "REAL ESTATE COMPANY ",
     "bannerVideo": "/coursesBgImages/abtf2.mp4",
     "topImage": "/industriesimg/realstate.jpg",
-
     "caseFlow": [
       {
         "problemTitle": "Problem Statement 1:",
@@ -26,8 +25,7 @@
         "solutionDescription": "To address this issue, we conduct training sessions for employees on data leakage, emphasizing its impact on both the organization and the individual employee. At the conclusion of these training sessions, we will facilitate the creation of NDAs between the employer and employee, using a techno-legal approach. Employees will be educated on the importance of NDAs and the consequences of data leakage, and the agreements will be signed in a respectful and amicable manner. This ensures that employees understand the risks involved and are committed to maintaining confidentiality and data security."
       }
     ],
-  "cherryDescription": "In any corporate environment, the lack of structured financial transactional data coupled with rapid technological advancements poses a significant risk to the business owner as this valuable information falling into the wrong hands will potentially result in extortion and detrimental consequences. Our approach to solve this issue is implementing a monthly data flow structure utilizing licensed Israeli Forensic Tools. This not only facilitates comprehensive data management but also enables the forensic examination and removal of unwanted problematic data ensuring complete security and integrity of that data.",
-
+    "cherryDescription": "In any corporate environment, the lack of structured financial transactional data coupled with rapid technological advancements poses a significant risk to the business owner as this valuable information falling into the wrong hands will potentially result in extortion and detrimental consequences. Our approach to solve this issue is implementing a monthly data flow structure utilizing licensed Israeli Forensic Tools. This not only facilitates comprehensive data management but also enables the forensic examination and removal of unwanted problematic data ensuring complete security and integrity of that data.",
     "scopeOfWork": [
       "Conduct forensic audits to investigate data leakage and employee nexus.",
       "Perform background checks and lifestyle checks of employees.",
@@ -39,120 +37,210 @@
     ]
   },
   {
-  "slug": "securing-trust-in-a-high-value-diamond-ecosystem",
-  "title": "Securing Trust in a High-Value Diamond Ecosystem",
-  "industry": "DIAMOND INDUSTRY",
-  "bannerVideo": "/coursesBgImages/abtf2.mp4",
-  "topImage": "/industriesimg/dimond.jpg",
-
-  "caseFlow": [
-    {
-      "problemTitle": "Problem Statement 1: Ransomware Attacks Disrupting Operations",
-      "problemDescription": "Ransomware attacks target high-value data such as exclusive jewelry designs, confidential client lists, CRM databases, and financial records. These attacks can paralyze production, delay transactions, and expose trade secrets, resulting in severe financial and reputational losses.",
-      "solutionTitle": "Proposed Solution 1",
-      "solutionDescription": "Implement a multi-layered cybersecurity defense including a Data Shielding System, next-generation endpoint protection, real-time encrypted backups, and deep forensic audits to trace and eliminate vulnerabilities while ensuring instant business recovery."
-    },
-    {
-      "problemTitle": "Problem Statement 2: Insider Threats & Confidential Data Leaks",
-      "problemDescription": "Employees or associates may intentionally or unintentionally leak confidential data such as exclusive design blueprints, supplier information, and high-value transaction records, leading to counterfeiting, business loss, and extortion.",
-      "solutionTitle": "Proposed Solution 2",
-      "solutionDescription": "Deploy an Employee Trust & Security Framework using behavior analytics, access control restrictions, AI-driven risk assessments, forensic monitoring, and structured cybersecurity awareness training to prevent internal data leaks."
-    },
-    {
-      "problemTitle": "Problem Statement 3: High-Value Financial Transactions at Risk",
-      "problemDescription": "The industry handles multi-million-dollar transactions daily, making it vulnerable to fraud, data breaches, and unauthorized leaks. Lack of legally binding agreements reduces accountability and delays detection of fraud.",
-      "solutionTitle": "Proposed Solution 3",
-      "solutionDescription": "Introduce a Techno-Legal Compliance System with blockchain-enabled transaction security, advanced financial surveillance for anomaly detection, and legally binding NDAs to ensure traceability, accountability, and legal protection."
-    },
-    {
-      "problemTitle": "Problem Statement 4: Dark Web Data Trading & Corporate Espionage",
-      "problemDescription": "Hackers target confidential data such as client lists, CRM data, pricing strategies, and supply chain details and sell them on the dark web, enabling counterfeit markets and unfair competition.",
-      "solutionTitle": "Proposed Solution 4",
-      "solutionDescription": "Implement continuous dark web surveillance, AI-driven threat modeling, and advanced forensic investigations to detect leaked data, identify breach sources, and enable legal action against perpetrators."
-    },
-    {
-      "problemTitle": "Problem Statement 5: Unsecured Digital Communication Channels",
-      "problemDescription": "Unencrypted emails, messaging apps, and outdated communication systems expose sensitive negotiations and financial dealings to interception and manipulation by cybercriminals.",
-      "solutionTitle": "Proposed Solution 5",
-      "solutionDescription": "Deploy end-to-end encrypted communication systems, secure collaboration tools, enterprise-grade secure email solutions, and zero-trust authentication protocols to protect confidential business communications."
-    }
-  ],
-
-  "cherryDescription": "In the diamond industry, unstructured financial and transactional data combined with rapid technological advancement creates significant risks such as extortion, fraud, counterfeiting, and business loss. We implement a monthly data flow structure using licensed Israeli forensic tools to ensure comprehensive data management, forensic examination, and removal of problematic data. With 24/7 monitoring, AI-driven alerts, and continuous forensic audits, we secure your data tighter than a vault—ensuring integrity, confidentiality, and complete peace of mind.",
-
-  "scopeOfWork": [
-    "Conduct forensic audits to detect and investigate data breaches, insider threats, and unauthorized access to confidential business information.",
-    "Perform notice period audits to ensure employees do not access or transfer company data after resignation, with full activity tracking and trace logs.",
-    "Execute random monthly cyber audits across Accounts, Marketing, Design, CRM, Manufacturing, and Intellectual Property departments.",
-    "Perform background checks and lifestyle assessments of key employees to identify potential internal risks.",
-    "Conduct regular vulnerability assessments to identify and mitigate weaknesses in systems and infrastructure.",
-    "Perform random and notice period audits using licensed Israeli forensic tools to ensure compliance and effectiveness of security measures.",
-    "Conduct gap assessments and address non-compliance to meet regulatory standards and best practices.",
-    "Use Israeli forensic tools for structured data management, forensic examination, and removal of problematic data.",
-    "Provide comprehensive cyber hygiene and cyber awareness training programs for employees.",
-    "Secure network systems with 24/7 surveillance and real-time alerts for suspicious or unauthorized activities."
-  ]
-},
-
-{
-  "slug": "protecting-intellectual-property-inside-a-connected-factory",
-  "title": "Protecting Intellectual Property Inside a Connected Factory ",
-  "industry": "Manufacturing Company",
-  "bannerVideo": "/coursesBgImages/abtf2.mp4",
-  "topImage": "/industriesimg/manufacturing.jpg",
-
-  "caseFlow": [
-  ],
-
-  "categoryWiseCaseStudy": [
-    {
-      "category": "External Threats",
-      "problemtitlec":"",
-      "problem": "Cyberattacks like ransomware are a huge threat.",
-      "solution": "To Counter these periodic assessments using a digital forensic approach where we use our Israeli Licensed forensic tools to identify gaps in the existing IT infrastructure and give the business owner a threat assessment report and mitigation plan."
-    },
-    {
-      "category": "Insider Threats",
-      "problem": "The main threat is the organization's IPs that can be design, drawings, customer data. This information is critical as if this info gets leaked, the entire organization can face a dire impact.",
-    "solution": ["To counter this we can do Periodic audits:",
-    "(a) Random audits Notice Period audits--- See Annexure ",
-    "(b) If any evidence found we can deep dive with proper due diligence using our on-field manpower doing lifestyle checks and background checks, Discrete Enquiries. Everence has the potential to do deep dive core intelligence."
-    ]  
-    },
-    {
-      "category": "IoT Device Security",
-      "problem": "A manufacturing companies using IoT devices, if the IOT devices get ",
-      "solution": "Random IoT device forensic assessments are conducted to secure data flow in alignment with IT security guidelines."
-    },
-    {
-      "category": "SOPs ",
-      "problem": "Many of the organisations do not have proper SOPs and policies in place, and even if they do, there is no mechanism to monitor it.",
-     "solution": ["To counter this we can do Periodic audits:",
-    "• Everence can structure your SOPs and policies as per the data flow, since after doing forensics, we get a clear picture of the data flow pattern.",
-    "• If there are already existing policies, we can audit them by doing forensics of the critical devices, once we get the report, we can compare to the existing IT policies and create a non-compliance Report. This can be generated periodically and mitigated, this will reduce the gaps."
-    ]   
-    },
-    {
-      "category": "Cyber Hygiene Awareness Training",
-      "problem": "Poor cyber hygiene practices such as clicking malicious links expose organizations to cyberattacks, data breaches, and financial losses.",
-      "solution": "Spoof email exercises are conducted to assess employee awareness, followed by customized cyber hygiene training programs."
-    },
-    {
-      "category": "Techno-Legal Documentation (NDAs)",
-      "problem": "The absence of non-disclosure agreements (NDAs) between employers and employees can be detrimental to an organization in the event of data leakage. Law enforcement may not pursue legal action (FIR) due to the lack of an NDA between the employer and employee.",
-      "solution": ["• To address this issue, we conduct training sessions for employees on data leakage, emphasizing its impact on both the organization and the individual employee. ",
-    "• At the conclusion of these training sessions, we will facilitate the creation of NDAs between the employer and employee, using a techno-legal approach. ",
-    "• Employees will be educated on the importance of NDAs and the consequences of data leakage, and the agreements will be signed in a respectful and amicable manner. This ensures that employees understand the risks involved and are committed to maintaining confidentiality and data security."
-    ]  
-    }
-  ],
-
-  "cherryDescription": "",
-
-  "scopeOfWork": [
-     ]
-}
-
-
-
+    "slug": "securing-trust-in-a-high-value-diamond-ecosystem",
+    "title": "Securing Trust in a High-Value Diamond Ecosystem",
+    "industry": "DIAMOND INDUSTRY",
+    "bannerVideo": "/coursesBgImages/abtf2.mp4",
+    "topImage": "/industriesimg/dimond.jpg",
+    "caseFlow": [
+      {
+        "problemTitle": "Problem Statement 1: Ransomware Attacks Disrupting Operations",
+        "problemDescription": "Ransomware attacks target high-value data such as exclusive jewelry designs, confidential client lists, CRM databases, and financial records. These attacks can paralyze production, delay transactions, and expose trade secrets, resulting in severe financial and reputational losses.",
+        "solutionTitle": "Proposed Solution 1",
+        "solutionDescription": "Implement a multi-layered cybersecurity defense including a Data Shielding System, next-generation endpoint protection, real-time encrypted backups, and deep forensic audits to trace and eliminate vulnerabilities while ensuring instant business recovery."
+      },
+      {
+        "problemTitle": "Problem Statement 2: Insider Threats & Confidential Data Leaks",
+        "problemDescription": "Employees or associates may intentionally or unintentionally leak confidential data such as exclusive design blueprints, supplier information, and high-value transaction records, leading to counterfeiting, business loss, and extortion.",
+        "solutionTitle": "Proposed Solution 2",
+        "solutionDescription": "Deploy an Employee Trust & Security Framework using behavior analytics, access control restrictions, AI-driven risk assessments, forensic monitoring, and structured cybersecurity awareness training to prevent internal data leaks."
+      },
+      {
+        "problemTitle": "Problem Statement 3: High-Value Financial Transactions at Risk",
+        "problemDescription": "The industry handles multi-million-dollar transactions daily, making it vulnerable to fraud, data breaches, and unauthorized leaks. Lack of legally binding agreements reduces accountability and delays detection of fraud.",
+        "solutionTitle": "Proposed Solution 3",
+        "solutionDescription": "Introduce a Techno-Legal Compliance System with blockchain-enabled transaction security, advanced financial surveillance for anomaly detection, and legally binding NDAs to ensure traceability, accountability, and legal protection."
+      },
+      {
+        "problemTitle": "Problem Statement 4: Dark Web Data Trading & Corporate Espionage",
+        "problemDescription": "Hackers target confidential data such as client lists, CRM data, pricing strategies, and supply chain details and sell them on the dark web, enabling counterfeit markets and unfair competition.",
+        "solutionTitle": "Proposed Solution 4",
+        "solutionDescription": "Implement continuous dark web surveillance, AI-driven threat modeling, and advanced forensic investigations to detect leaked data, identify breach sources, and enable legal action against perpetrators."
+      },
+      {
+        "problemTitle": "Problem Statement 5: Unsecured Digital Communication Channels",
+        "problemDescription": "Unencrypted emails, messaging apps, and outdated communication systems expose sensitive negotiations and financial dealings to interception and manipulation by cybercriminals.",
+        "solutionTitle": "Proposed Solution 5",
+        "solutionDescription": "Deploy end-to-end encrypted communication systems, secure collaboration tools, enterprise-grade secure email solutions, and zero-trust authentication protocols to protect confidential business communications."
+      }
+    ],
+    "cherryDescription": "In the diamond industry, unstructured financial and transactional data combined with rapid technological advancement creates significant risks such as extortion, fraud, counterfeiting, and business loss. We implement a monthly data flow structure using licensed Israeli forensic tools to ensure comprehensive data management, forensic examination, and removal of problematic data. With 24/7 monitoring, AI-driven alerts, and continuous forensic audits, we secure your data tighter than a vault—ensuring integrity, confidentiality, and complete peace of mind.",
+    "scopeOfWork": [
+      "Conduct forensic audits to detect and investigate data breaches, insider threats, and unauthorized access to confidential business information.",
+      "Perform notice period audits to ensure employees do not access or transfer company data after resignation, with full activity tracking and trace logs.",
+      "Execute random monthly cyber audits across Accounts, Marketing, Design, CRM, Manufacturing, and Intellectual Property departments.",
+      "Perform background checks and lifestyle assessments of key employees to identify potential internal risks.",
+      "Conduct regular vulnerability assessments to identify and mitigate weaknesses in systems and infrastructure.",
+      "Perform random and notice period audits using licensed Israeli forensic tools to ensure compliance and effectiveness of security measures.",
+      "Conduct gap assessments and address non-compliance to meet regulatory standards and best practices.",
+      "Use Israeli forensic tools for structured data management, forensic examination, and removal of problematic data.",
+      "Provide comprehensive cyber hygiene and cyber awareness training programs for employees.",
+      "Secure network systems with 24/7 surveillance and real-time alerts for suspicious or unauthorized activities."
+    ]
+  },
+  {
+    "slug": "protecting-intellectual-property-inside-a-connected-factory",
+    "title": "Protecting Intellectual Property Inside a Connected Factory ",
+    "industry": "Manufacturing Company",
+    "bannerVideo": "/coursesBgImages/abtf2.mp4",
+    "topImage": "/industriesimg/manufacturing.jpg",
+    "caseFlow": [],
+    "categoryWiseCaseStudy": [
+      {
+        "category": "External Threats",
+        "problemtitlec": "",
+        "problem": "Cyberattacks like ransomware are a huge threat.",
+        "solution": "To Counter these periodic assessments using a digital forensic approach where we use our Israeli Licensed forensic tools to identify gaps in the existing IT infrastructure and give the business owner a threat assessment report and mitigation plan."
+      },
+      {
+        "category": "Insider Threats",
+        "problem": "The main threat is the organization's IPs that can be design, drawings, customer data. This information is critical as if this info gets leaked, the entire organization can face a dire impact.",
+        "solution": [
+          "To counter this we can do Periodic audits:",
+          "(a) Random audits Notice Period audits--- See Annexure ",
+          "(b) If any evidence found we can deep dive with proper due diligence using our on-field manpower doing lifestyle checks and background checks, Discrete Enquiries. Everence has the potential to do deep dive core intelligence."
+        ]
+      },
+      {
+        "category": "IoT Device Security",
+        "problem": "A manufacturing companies using IoT devices, if the IOT devices get ",
+        "solution": "Random IoT device forensic assessments are conducted to secure data flow in alignment with IT security guidelines."
+      },
+      {
+        "category": "SOPs ",
+        "problem": "Many of the organisations do not have proper SOPs and policies in place, and even if they do, there is no mechanism to monitor it.",
+        "solution": [
+          "To counter this we can do Periodic audits:",
+          "• Everence can structure your SOPs and policies as per the data flow, since after doing forensics, we get a clear picture of the data flow pattern.",
+          "• If there are already existing policies, we can audit them by doing forensics of the critical devices, once we get the report, we can compare to the existing IT policies and create a non-compliance Report. This can be generated periodically and mitigated, this will reduce the gaps."
+        ]
+      },
+      {
+        "category": "Cyber Hygiene Awareness Training",
+        "problem": "Poor cyber hygiene practices such as clicking malicious links expose organizations to cyberattacks, data breaches, and financial losses.",
+        "solution": "Spoof email exercises are conducted to assess employee awareness, followed by customized cyber hygiene training programs."
+      },
+      {
+        "category": "Techno-Legal Documentation (NDAs)",
+        "problem": "The absence of non-disclosure agreements (NDAs) between employers and employees can be detrimental to an organization in the event of data leakage. Law enforcement may not pursue legal action (FIR) due to the lack of an NDA between the employer and employee.",
+        "solution": [
+          "• To address this issue, we conduct training sessions for employees on data leakage, emphasizing its impact on both the organization and the individual employee. ",
+          "• At the conclusion of these training sessions, we will facilitate the creation of NDAs between the employer and employee, using a techno-legal approach. ",
+          "• Employees will be educated on the importance of NDAs and the consequences of data leakage, and the agreements will be signed in a respectful and amicable manner. This ensures that employees understand the risks involved and are committed to maintaining confidentiality and data security."
+        ]
+      }
+    ],
+    "cherryDescription": "",
+    "scopeOfWork": []
+  },
+  {
+    "slug": "jewelry-firm-whatsapp-impersonation-device-compromise",
+    "title": "Jewelry Firm: Investigation of WhatsApp Impersonation and Device Compromise",
+    "industry": "JEWELRY FIRM",
+    "bannerVideo": "/coursesBgImages/abtf2.mp4",
+    "topImage": "/images/case-studies/jewelry-whatsapp-fraud.jpg",
+    "caseFlow": [
+      {
+        "problemTitle": "The Challenge",
+        "problemDescription": "An attacker impersonated the firm's owner through WhatsApp and persuaded an accountant to release a high-value bank transfer. The owner later confirmed the payment was unauthorized. The accountant's phone and an office device used to save screenshots were also suspected of compromise; the screenshots disappeared after the device screen went blank.",
+        "solutionTitle": "Everence Approach",
+        "solutionDescription": "Everence deployed a malware expert and digital forensic analyst to examine the accountant's phone and the internal office device. The team reviewed available chat and device information, scanned and examined both devices, and identified external malicious applications linked to the compromise."
+      },
+      {
+        "problemTitle": "Key Findings",
+        "problemDescription": "The payment instruction was fraudulent; the accountant's phone and internal office device showed evidence of compromise; external malicious applications were identified; and the saved screenshots disappeared during the reported incident.",
+        "solutionTitle": "Evidence Documentation",
+        "solutionDescription": "Everence documented the forensic findings and supporting evidence for the firm to support its case and share with police."
+      }
+    ],
+    "cherryDescription": "A WhatsApp impersonation incident led to an unauthorized bank transfer and concerns about compromised devices. Everence's malware and digital forensic examination identified malicious applications and documented evidence for the firm's response.",
+    "scopeOfWork": [
+      "Digital Forensic Incident Response (DFIR)",
+      "On-site assessment by a malware expert and digital forensic analyst",
+      "Digital forensic assessment of the accountant's phone and internal office device",
+      "Forensic malware investigation to identify malicious applications",
+      "Evidence documentation and case support"
+    ]
+  },
+  {
+    "slug": "jewelry-manufacturer-ransomware-attack-contained",
+    "title": "A Quick Response Helps a Jewelry Manufacturer Stop a Ransomware Attack from Spreading",
+    "industry": "JEWELRY MANUFACTURING",
+    "bannerVideo": "/coursesBgImages/abtf2.mp4",
+    "topImage": "/images/case-studies/jewelry-ransomware.jpg",
+    "caseFlow": [
+      {
+        "problemTitle": "The Challenge",
+        "problemDescription": "A jewelry manufacturer with more than 650 computers and devices faced ransomware on a server accessed through a third-party team's device. Files began encrypting. The company's IT person quickly disconnected the affected server and network switches, an action informed by earlier cyber awareness training.",
+        "solutionTitle": "Our Investigation",
+        "solutionDescription": "Everence examined the affected server and firewall logs, reviewed the two external IP addresses that accessed the server through the third-party device, and checked the wider network to determine the scope. The investigation found only the server was affected; the other devices were safe."
+      },
+      {
+        "problemTitle": "Our Response",
+        "problemDescription": "The response included forensic examination of the server, firewall-log analysis, network checks, isolation and safe handling of the server, root-cause analysis, and a report.",
+        "solutionTitle": "Outcome",
+        "solutionDescription": "The attack was contained before it spread. Only one server was affected, other devices remained safe, and files were recovered using the company's backups. The report identified the third-party device as the entry route."
+      }
+    ],
+    "cherryDescription": "Fast isolation, cyber awareness training, network investigation, and available backups helped the manufacturer contain the ransomware incident to one server and recover the locked files.",
+    "scopeOfWork": [
+      "Forensic examination of the affected server",
+      "Firewall and network-log analysis",
+      "Network-wide assessment of 650+ devices",
+      "Containment and safe handling of the affected server",
+      "Root-cause analysis and reporting",
+      "Recovery support using existing backups"
+    ]
+  },
+  {
+    "slug": "financial-firm-valleyrat-malware-incident",
+    "title": "Rapid Response Prevents a Financial Firm from a Potential Ransomware & Data Theft Incident",
+    "industry": "FINANCIAL SERVICES",
+    "bannerVideo": "/coursesBgImages/abtf2.mp4",
+    "topImage": "/images/case-studies/financial-valleyrat-response.jpg",
+    "caseFlow": [
+      {
+        "problemTitle": "The Challenge",
+        "problemDescription": "A compromised phone belonging to a trusted contact sent a fraudulent ZIP file disguised as an Income Tax document to contacts. An employee of the financial firm downloaded and extracted it, installing malicious software. After receiving a warning, the owner disconnected office systems from the network and shut down operations before further damage could occur.",
+        "solutionTitle": "Our Investigation",
+        "solutionDescription": "Forensic analysis identified the installation time and source of the malicious file, confirmed a hidden Remote Access Trojan from the ValleyRAT malware family, and found remote-management software apparently intended to access additional systems and servers."
+      },
+      {
+        "problemTitle": "Our Response",
+        "problemDescription": "Everence examined the infected workstation, analyzed firewall and network logs, checked for lateral movement, contained the infected system, hunted for malware across the organization using Indicators of Compromise, and assessed the IT infrastructure.",
+        "solutionTitle": "Outcome",
+        "solutionDescription": "The investigation found no evidence of malware spreading to other systems. Critical servers remained secure, the network was sanitized, and security improvements were recommended and implemented."
+      }
+    ],
+    "cherryDescription": "Rapid reporting and immediate network isolation helped prevent a malicious ValleyRAT infection from spreading. Everence's forensic investigation and organization-wide malware hunting supported containment and security improvements.",
+    "scopeOfWork": [
+      "Digital forensic examination of the infected workstation",
+      "ValleyRAT malware identification",
+      "Firewall and network-log analysis",
+      "Verification of lateral movement",
+      "System isolation and containment",
+      "Organization-wide malware hunting using IOCs",
+      "IT infrastructure security assessment"
+    ]
+  },
+  {
+    "slug": "smart-city-project-ransomware-root-cause-analysis",
+    "title": "Smart City Project: Ransomware Case Study",
+    "industry": "SMART CITY PROJECT",
+    "bannerVideo": "/coursesBgImages/abtf2.mp4",
+    "topImage": "/images/case-studies/smart-city-infrastructure.jpg",
+    "caseFlow": [],
+    "cherryDescription": "The uploaded Smart City case-study PDF did not provide readable case details during extraction. This entry is intentionally limited to the project title until the full case narrative can be recovered.",
+    "scopeOfWork": []
+  }
 ]
